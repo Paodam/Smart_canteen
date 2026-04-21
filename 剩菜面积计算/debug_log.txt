@@ -160,3 +160,83 @@ ROI:1 Name:菜品区 2 (右中) Complexity:55.30 Threshold:12.0
 ROI:2 Name:菜品区 3 (左长格) Complexity:30.97 Threshold:12.0
 ROI:3 Name:米饭区 (下长格) Complexity:59.55 Threshold:15.5
   Rice Check: Saturation:32.43 Value:143.44
+
+--- Analysis at 2026-02-02T03:47:18 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:37.86 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:14.54 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:37.80 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:33.95 Threshold:15.5
+  Rice Check: Saturation:50.04 Value:158.54
+
+--- Analysis at 2026-02-02T03:47:50 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:39.93 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:19.17 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:21.81 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:34.93 Threshold:15.5
+  Rice Check: Saturation:40.33 Value:59.92
+
+--- Analysis at 2026-02-02T03:48:18 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:42.34 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:45.89 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:43.28 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:38.15 Threshold:15.5
+  Rice Check: Saturation:37.78 Value:144.90
+
+--- Analysis at 2026-02-02T03:48:28 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:23.21 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:16.78 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:40.50 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:31.82 Threshold:15.5
+  Rice Check: Saturation:37.27 Value:140.58
+
+--- Analysis at 2026-02-02T03:48:38 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:32.87 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:31.86 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:42.22 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:34.00 Threshold:15.5
+  Rice Check: Saturation:39.44 Value:138.18
+
+--- Analysis at 2026-02-06T01:24:27 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:28.59 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:29.03 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:45.87 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:35.76 Threshold:15.5
+  Rice Check: Saturation:43.54 Value:138.87
+
+--- Analysis at 2026-02-06T01:25:25 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:27.95 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:28.42 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:46.09 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:37.05 Threshold:15.5
+  Rice Check: Saturation:61.55 Value:120.64
+
+--- Analysis at 2026-02-06T06:37:28 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:47.24 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:35.23 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:51.40 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:39.88 Threshold:15.5
+  Rice Check: Saturation:51.73 Value:134.85
+
+--- Analysis at 2026-04-20T08:43:21 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:39.46 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:42.47 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:52.72 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:43.49 Threshold:15.5
+  Rice Check: Saturation:26.87 Value:175.69
+
+--- Analysis at 2026-04-20T08:43:50 ---
+Is Warped: False
+ROI:0 Name:菜品区 1 (左上) Complexity:27.95 Threshold:12.0
+ROI:1 Name:菜品区 2 (右中) Complexity:22.83 Threshold:12.0
+ROI:2 Name:菜品区 3 (左长格) Complexity:46.35 Threshold:12.0
+ROI:3 Name:米饭区 (下长格) Complexity:38.72 Threshold:15.5
+  Rice Check: Saturation:48.10 Value:135.12

@@ -6,7 +6,7 @@ echo ==========================================
 
 :: 启动后端服务
 echo [1/2] 正在启动后端服务...
-start "后端服务器 (Port 8000)" cmd /k "cd /d %~dp0 && venv\Scripts\python.exe run_server.py"
+start "后端服务器 (Port 8000)" cmd /k "cd /d %~dp0 && D:\Anaconda\envs\Target_Recognition\python.exe run_server.py"
 
 :: 等待几秒确保后端启动（可选）
 timeout /t 3 /nobreak > nul
