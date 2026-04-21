@@ -171,6 +171,15 @@ npm run dev
 
 > 注意：请先确认 `YOLO_MODEL_PATH` 指向本机实际模型文件。
 
+### 7.5 Python 依赖说明（`requirements.txt`）
+
+`requirements.txt` 已按项目代码中的实际导入同步整理，覆盖：
+
+- 后端 API 与数据层：`fastapi`、`uvicorn`、`sqlalchemy`、`python-multipart`、`pydantic-settings`、`httpx`、`requests`
+- 视觉识别与深度学习：`numpy`、`opencv-python`、`pillow`、`matplotlib`、`torch`、`torchvision`、`ultralytics`、`segment-anything`
+- 统计导出：`pandas`、`openpyxl`
+- 数据集与工具脚本：`pyyaml`、`tqdm`、`rembg`
+
 ## 8. 训练与算法开发相关脚本
 
 - `标准框多菜品识别/synthesize_tray_strict.py`：合成训练数据（固定分格贴图生成 YOLO 标签）
